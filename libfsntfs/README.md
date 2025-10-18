@@ -7,4 +7,4 @@ See examples for usage.
 
 ## License
 
-Licenced as LGPL-3.0+ in accordance with libevtx's license.
+Licenced as LGPL-3.0+ in accordance with libfsntfs's license.
